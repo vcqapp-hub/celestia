@@ -21,3 +21,6 @@
 ## Detailed reference
 - [Full AI reference](https://vcqapp-hub.github.io/celestia/llms-full.txt)
 - [App download](https://play.google.com/store/apps/details?id=com.vcqapp.celestia)
+
+## Research Blog Guides
+- [Mapping the Fourth Dimension: How Your REM Dreams Connect to the Cosmos](https://vcqapp-hub.github.io/celestia/blog/celestia-mapping-the-fourth-dimension-how-your-rem-dreams-connect-to-the-.html): Stop blaming your subconscious for confusing dreams. Learn how REM science and celestial patterns explain your journey through the fourth dimension today.
