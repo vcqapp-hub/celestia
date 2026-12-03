@@ -36,3 +36,10 @@ Summary: Discover how Mercury, Venus and Mars lighting up the night sky can deco
   - Live sky data can be the missing key to interpreting REM symbols
   - Celestia syncs your birth chart, nightly planets, and dream journal for a personalized mythic map
   - A three‑planet night is a natural prompt for a focused dream‑writing ritual
+
+### Tonight's Sky: Decode Your Dream Patterns & Lunar Pull
+URL: https://vcqapp-hub.github.io/celestia/blog/celestia-tonight-s-sky-decode-your-dream-patterns-lunar-pull.html
+Summary: Discover the REM sleep secrets behind your dreams. Use live NASA sky data and AI dream analysis to decode your subconscious tonight.
+  - Your brain spends over two hours a night weaving emotional and sensory data into narrative dreams, acting as a primary mechanism for memory consolidation.
+  - The 'Apophenia' drive—the human need to find personal meaning in cosmic and subconscious patterns—is a valid psychological tool for self-discovery, not a flaw.
+  - Live astronomical data, such as the current planetary transits in Virgo and Libra, provides a real-world, time-bound framework to contextualize your recurring dream symbols.
