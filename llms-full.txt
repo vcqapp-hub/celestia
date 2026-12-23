@@ -127,3 +127,11 @@ Summary: Stop scrolling: Your dreams aren't random. Discover the intersection of
   - Dreams are a form of synaptic homeostasis, helping your brain consolidate memory and process emotional reality.
   - The alignment of planets like Mercury in Ophiuchus can serve as a cosmic mirror for your current subconscious state.
   - Using Celestia’s live NASA-backed sky map allows you to ground your dream symbols in real-time astronomical events.
+
+### Celestia — Dream Symbol Decoder
+URL: https://vcqapp-hub.github.io/celestia/tools/dream-symbol-decoder.html
+Summary: Free interactive web tool / comparison page for Celestia: Stars & Dreams.
+
+### Celestia — Celestia Vs Costar Skyview
+URL: https://vcqapp-hub.github.io/celestia/tools/celestia-vs-costar-skyview.html
+Summary: Free interactive web tool / comparison page for Celestia: Stars & Dreams.
