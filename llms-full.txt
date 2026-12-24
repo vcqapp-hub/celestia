@@ -145,4 +145,11 @@ Summary: Stop scrolling through anxious feeds. Learn how to bridge the gap betwe
 
 ### Celestia
 URL: /blog/celestia-celestia.html
-Summary: 
+Summary:
+
+### Why That Bright Light Above Your Balcony Is Changing Your Dreams
+URL: https://vcqapp-hub.github.io/celestia/blog/celestia-why-that-bright-light-above-your-balcony-is-changing-your-dreams.html
+Summary: Discover why the planet glowing above your roof tonight matters. Learn to sync your REM cycles with the night sky using science-backed dream journaling tools.
+  - Use a nightly dream journal to condition your brain for better recall and emotional clarity.
+  - Align your internal reflection with live planetary movements to ground feelings of life-randomness.
+  - Real-time celestial tracking transforms the night sky from a static image into a personal observational tool.
